@@ -1,3 +1,10 @@
-Welcome to the ListManipulationJS wiki!
+## Welcome to the ListManipulationJS wiki!
 
 I originally started this library while working on an MVC project that displayed tables of info to the user. We were originally doing all the sorting, searching, and paging server-side. But that was slow, and it seemed stupid to pass all the info back when javascript was more than capable of handling it.
+
+##The Layout
+ListManipulationjs will contain at least 2 files
+###TableView.js
+TableView is a class that contains a list and can be used to search, sort, select, or submit the rows of a given table
+###ListManipulation.js
+The backend which is responsible for doing the heavy lifting of sorting/searching a List   

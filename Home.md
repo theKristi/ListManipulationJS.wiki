@@ -6,5 +6,7 @@ I originally started this library while working on an MVC project that displayed
 ListManipulationjs will contain at least 2 files
 ###TableView.js
 TableView is a class that contains a list and can be used to search, sort, select, or submit the rows of a given table
+-TableView accepts an htmltable,and makes List then wires up appropriate events based on the tables data attributes
+
 ###ListManipulation.js
 The backend which is responsible for doing the heavy lifting of sorting/searching a List   

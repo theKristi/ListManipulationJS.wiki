@@ -10,5 +10,4 @@ TableView is a class that contains a list and can be used to search, sort, selec
 
 ### ListManipulation.js
 The backend which is responsible for doing the heavy lifting of sorting/searching a List.
-   #### The Constructor
-   The Constructor accepts an array of Javascript objects as a parameter which will represent the list. It defines private functions setList(list) and getList 
+ 
